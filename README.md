@@ -99,10 +99,10 @@ I'm a **backend-focused Software Development Engineer (SDE-2)** at Raymedis Medi
 
 ---
 
-### 📈 Contribution Graph
+### 📈 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=discreteBody&bg_color=0d1117&color=79d3c3&line=36bcf7&point=ffffff&area=true&hide_border=true" alt="Contribution graph"/>
+  <img src="https://streak-stats.demolab.com?user=discreteBody&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
 </div>
 
 <p align="center">
